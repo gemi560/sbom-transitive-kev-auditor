@@ -1,0 +1,22 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "Transitive SBOM, OSV CVE, CISA KEV & EPSS Audit Output",
+  "description": "Structured CI Gate summary, CycloneDX 1.5 SBOM, and per-node transitive vulnerability/license audit dataset.",
+  "properties": {
+    "summary": {
+      "type": "string",
+      "title": "CI Gate Audit Summary",
+      "template": "{{links.apiDefaultKeyValueStoreUrl}}/records/OUTPUT_SUMMARY"
+    },
+    "cyclonedxSbom": {
+      "type": "string",
+      "title": "CycloneDX 1.5 SBOM",
+      "template": "{{links.apiDefaultKeyValueStoreUrl}}/records/CYCLONEDX_SBOM"
+    },
+    "findings": {
+      "type": "string",
+      "title": "Package Audit Findings Dataset",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    }
+  }
+}

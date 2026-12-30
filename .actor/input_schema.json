@@ -1,0 +1,64 @@
+{
+  "title": "Transitive SBOM, CISA KEV & EPSS Supply-Chain Auditor Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "packages": {
+      "title": "Direct Packages (ecosystem:name@version)",
+      "type": "array",
+      "description": "List of packages to resolve transitively (e.g. npm:express@4.18.2, pypi:requests@2.31.0, cargo:serde@1.0.190, go:github.com/gin-gonic/gin@v1.9.1).",
+      "editor": "stringList",
+      "default": [
+        "npm:express@4.18.2",
+        "npm:lodash@4.17.20",
+        "pypi:urllib3@1.26.5"
+      ]
+    },
+    "packageJsonText": {
+      "title": "Raw package.json (Optional)",
+      "type": "string",
+      "description": "Paste full package.json contents to automatically resolve direct and transitive npm dependencies.",
+      "editor": "textarea"
+    },
+    "requirementsTxt": {
+      "title": "Raw requirements.txt (Optional)",
+      "type": "string",
+      "description": "Paste Python requirements.txt contents to automatically resolve direct and transitive PyPI dependencies.",
+      "editor": "textarea"
+    },
+    "resolveTransitive": {
+      "title": "Resolve Full Transitive Dependency Graph (deps.dev)",
+      "type": "boolean",
+      "description": "When enabled, fetches the full transitive dependency graph from Google deps.dev and computes shortest dependency paths to hidden vulnerabilities.",
+      "default": true
+    },
+    "includeCleanNodes": {
+      "title": "Include Clean (Non-Vulnerable) Nodes in Dataset",
+      "type": "boolean",
+      "description": "If false, only outputs vulnerable, KEV-flagged, or copyleft-license nodes to keep output concise and lower event charges.",
+      "default": false
+    },
+    "maxNodesPerPackage": {
+      "title": "Max Transitive Nodes per Root Package",
+      "type": "integer",
+      "description": "Maximum number of transitive dependency nodes resolved per root package (1-500).",
+      "minimum": 1,
+      "maximum": 500,
+      "default": 150
+    },
+    "failOnKev": {
+      "title": "CI Gate: Fail on CISA KEV Active Exploit",
+      "type": "boolean",
+      "description": "Set CI gate status to FAIL whenever any direct or transitive dependency matches an actively exploited CISA KEV CVE.",
+      "default": true
+    },
+    "failOnEpssAbove": {
+      "title": "CI Gate: Fail When EPSS Exploit Probability Exceeds Threshold (0-1)",
+      "type": "number",
+      "description": "Set CI gate status to FAIL if any detected CVE has a 30-day FIRST.org EPSS probability at or above this threshold.",
+      "minimum": 0,
+      "maximum": 1,
+      "default": 0.5
+    }
+  }
+}

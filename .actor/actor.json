@@ -1,0 +1,14 @@
+{
+  "actorSpecification": 1,
+  "name": "sbom-transitive-kev-auditor",
+  "title": "Transitive SBOM, OSV CVE, CISA KEV & EPSS Supply-Chain Auditor (Go + MCP)",
+  "description": "High-speed compiled Go engine resolving FULL transitive dependency graphs via Google deps.dev across npm, PyPI, Cargo, Go, and Maven, cross-joined with OSV.dev CVEs, live CISA KEV active exploits, FIRST.org EPSS probabilities, and transitive copyleft license contamination. Zero browser, ~18MB RAM, CycloneDX 1.5 SBOM + CI Gate + MCP.",
+  "version": "1.0",
+  "meta": {
+    "templateId": "go-custom-actor"
+  },
+  "input": "./input_schema.json",
+  "output": "./output_schema.json",
+  "dockerfile": "../Dockerfile",
+  "usesStandbyMode": true
+}
