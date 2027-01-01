@@ -3,7 +3,8 @@
 - **Skill**: Global Regulatory Compliance MCP Suite
 - **Listing Type**: Free (`$0`, no payouts / Stripe / Zoneless USDC configured)
 - **Submission ID**: `43887b26-5122-4222-81ac-ec0e2b815146`
-- **Current Status**: Pending Review / In review — resubmitted **2027-01-01 22:02 KST** as **v1.1** (typical review time 24–48h)
+- **Current Status**: LIVE (Approved 2027-01-01 22:15 KST)
+- **Live URL**: https://www.agensi.io/skills/global-regulatory-compliance-mcp-suite
 
 ## Timeline
 
@@ -20,6 +21,7 @@
   6. **SBOM transitive dependency & KEV audit** (`SBM-01`–`SBM-14`: local CycloneDX/SPDX, OSV, CISA KEV)
 
   The 5 `fond_thunderclap/*` Apify MCP servers (`cosmetics-compliance-mcp`, `food-label-compliance-mcp`, `ai-act-korea-compliance-mcp`, `product-cert-compliance-mcp`, `privacy-transfer-compliance-mcp`) were moved to an **Optional Extra (Not Required)** section only. Listing metadata was updated to standalone-first (Summary, Description, Technical Details, Demo, FAQ; Permissions: Network Access and Environment Variables unchecked, Read Files only).
+- **2027-01-01 22:15 KST** — **Approved & Live**: Global Regulatory Compliance MCP Suite passed review and the 8-point security scan (13 minutes after v1.1 resubmission). Public URL: https://www.agensi.io/skills/global-regulatory-compliance-mcp-suite
 
 ## Package contents (v1.1)
 
@@ -36,6 +38,6 @@
 
 ## Follow-up
 
-- Automated mailbox monitoring is active for further Agensi review emails (approvals or revision requests).
-- The managing agent can update this file when publishing new actors or revising the checklists.
-- On approval: record the public listing URL and date here.
+- **Approval complete** — the skill is live and the public listing URL is verified: https://www.agensi.io/skills/global-regulatory-compliance-mcp-suite (live page shows `Security scan passed today` for the 8-point scan; Free listing, `$0`).
+- Future revisions are submitted by resubmitting the skill package through the same Agensi submission (Submission ID above); record each review result in the timeline.
+- Keep this file updated when new public actors are published or the checklists are revised.
